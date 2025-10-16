@@ -1,0 +1,29 @@
+html, body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* centra vertical */
+    align-items: center;     /* centra horizontal */
+    text-align: center;
+    min-height: 100vh;
+    background: url("OIP.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+.contenedor{
+    background-color: white;
+    border-radius: 30px;
+    padding: 20px;
+    box-shadow: 0 0 10px;
+}
+
+.boton
+
+
